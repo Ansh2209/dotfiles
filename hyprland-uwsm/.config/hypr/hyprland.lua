@@ -11,6 +11,14 @@ hl.monitor({
   scale = "1.0",
 })
 
+hl.monitor({
+  output = "",
+  mode = "preferred",
+  position = "auto",
+  scale = 1,
+  mirror = "eDP-1",
+})
+
 hl.config({
   general = {
     gaps_in = 5,
