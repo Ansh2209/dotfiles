@@ -31,7 +31,7 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launcher .. " vicinae://launch/applic
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(launcher .. " vicinae://launch/clipboard/history")) -- Clipboard History
 hl.bind(mainMod .. " + I", hl.dsp.exec_cmd(settings))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(powerMenu))
-hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(networkMenu)) -- Toggle network (wifi) menu
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(networkMenu))   -- Toggle network (wifi) menu
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(wallpaperMenu)) -- Toggle wallpaper menu
 
 -- MOVE FOCUS WITH ARROW KEYS
