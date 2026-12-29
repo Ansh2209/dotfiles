@@ -21,6 +21,11 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "fullscreen
 hl.bind(mainMod .. " + TAB", hl.dsp.window.cycle_next())                                                 -- cycle next window
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))                                                  -- lock
 
+-- LID ACTIONS
+hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("loginctl lock-session"), { locked = true })               -- lock screen when lid close
+hl.bind("switch:on:Lid Switch", hl.dsp.dpms({ action = "disable", monitor = "eDP-1" }), { locked = true }) -- off screen when lid close
+hl.bind("switch:off:Lid Switch", hl.dsp.dpms({ action = "enable", monitor = "eDP-1" }), { locked = true }) -- on screen when lid open
+
 -- LAUNCHING STUFF
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
