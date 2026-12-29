@@ -12,6 +12,7 @@ local powerMenu = ipc .. " panel-toggle session"
 local settings = ipc .. " settings-open"
 local networkMenu = ipc .. " panel-toggle control-center network"
 local wallpaperMenu = ipc .. " panel-toggle wallpaper"
+local superCaffeine = ipc .. " plugin bagusk99/super-caffeine:super-caffeine-service all toggle"
 
 -- ACTIONS
 hl.bind(mainMod .. " + C", hl.dsp.window.close())                                                        -- close a window
@@ -20,6 +21,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" })) -- fullscreen a window
 hl.bind(mainMod .. " + TAB", hl.dsp.window.cycle_next())                                                 -- cycle next window
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))                                                  -- lock
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd(superCaffeine))                                       -- toggle noctalia superCaffeine
 
 -- LID ACTIONS
 hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("loginctl lock-session"), { locked = true })               -- lock screen when lid close
